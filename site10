@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Mitski – Indie Poética</title>
+  <style>
+    body {
+      background-color: #FFFAE3; /* amarelo claro */
+      color: #004D00;             /* verde escuro */
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      line-height: 1.6;
+      margin: 0; padding: 0;
+    }
+    .container { padding: 20px; max-width: 800px; margin: auto; }
+    h1, h2 { color: #000; }
+    img { max-width: 100%; height: auto; display: block; margin: 10px 0; }
+    .access-btn {
+      position: fixed; top: 10px; right: 10px;
+      background: #004D00; color: #FFFAE3;
+      padding: 8px; border: none; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <button class="access-btn" onclick="toggleContrast()">Acessibilidade</button>
+  <div class="container">
+    <h1>Mitski – Uma voz poética do indie contemporâneo</h1>
+    <section>
+      <h2>Por que você deve dar uma chance às músicas dela</h2>
+      <p>Mitski cria composições emocionais e poéticas, com vulnerabilidade crua que toca profundamente seus ouvintes. Suas letras abordam solidão, identidade e emoções complexas, tudo com uma musicalidade intensa que mistura indie rock, pop alternativo e elementos clássicos.</p>
+    </section>
+
+    <section>
+      <h2>O começo da carreira</h2>
+      <p>Ela começou escrevendo e compondo enquanto estudava música na SUNY Purchase. Em 2012, lançou o primeiro álbum <em>Lush</em>, seguido de <em>Retired from Sad, New Career in Business</em> em 2013. Em 2014 lançou <em>Bury Me at Makeout Creek</em>, marcando sua transição sonora.</p>
+    </section>
+
+    <section>
+      <h2>Quando ela se tornou famosa</h2>
+      <p>O álbum <em>Puberty 2</em> (2016) consolidou a reputação de Mitski, com músicas como "Your Best American Girl". Em 2018, <em>Be the Cowboy</em> a projetou ainda mais, chegando ao Billboard 200 e recebendo ampla aclamação.</p>
+    </section>
+
+    <section>
+      <h2>Fatos importantes</h2>
+      <ul>
+        <li>É filha de diplomatas, nasceu no Japão e viveu em vários países, o que influencia sua música.</li>
+        <li>Em 2022 lançou <em>Laurel Hell</em>, que mistura synth-pop e indie.</li>
+        <li>Seu álbum mais recente é <em>The Land Is Inhospitable and So Are We</em> (2023), com a faixa “My Love Mine All Mine” chegando ao Billboard Hot 100.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Prêmios e reconhecimentos</h2>
+      <p>Em 2024, seu álbum <em>The Land Is Inhospitable and So Are We</em> foi indicado ao Libera Awards como Record of the Year.</p>
+      <p>Ela também recebeu indicações ao Oscar por "This Is a Life", do filme <em>Everything Everywhere All at Once</em>.</p>
+    </section>
+
+    <section>
+      <h2>Galeria</h2>
+      <img src="mitski1.jpg" alt="Mitski cantando em um show">
+      <img src="mitski2.jpg" alt="Mitski sorrindo durante um festival">
+      <img src="mitski3.jpg" alt="Mitski tocando em um palco iluminado">
+    </section>
+  </div>
+
+  <script>
+    function toggleContrast() {
+      document.body.style.backgroundColor =
+        document.body.style.backgroundColor === '#000' ? '#FFFAE3' : '#000';
+      document.body.style.color =
+        document.body.style.color === '#FFF' ? '#004D00' : '#FFF';
+    }
+  </script>
+</body>
+</html>
